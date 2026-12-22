@@ -1,0 +1,1223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Invent Productions | We Create. We Capture. We Inspire.</title>
+
+<meta name="description" content="Invent Productions — Creative production, filmmaking, photography and visual storytelling.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* ==============================
+   GLOBAL SETTINGS
+============================== */
+
+:root {
+    --bg: #080812;
+    --surface: #11111F;
+    --surface-light: #171525;
+
+    --indigo: #4F46E5;
+    --primary: #6366F1;
+    --violet: #8B5CF6;
+    --light-violet: #A78BFA;
+
+    --text: #F5F3FF;
+    --muted: #A5A3B8;
+
+    --border: rgba(139, 92, 246, 0.16);
+
+    --gradient: linear-gradient(
+        100deg,
+        #4F46E5,
+        #8B5CF6
+    );
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+
+    background: rgba(8, 8, 18, 0.88);
+    backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid var(--border);
+}
+
+.nav {
+    height: 76px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: var(--violet);
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+
+    list-style: none;
+
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.nav-links a {
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--light-violet);
+}
+
+.nav-btn,
+.primary-btn {
+    display: inline-block;
+
+    padding: 13px 22px;
+
+    background: var(--gradient);
+    color: white;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.nav-btn:hover,
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, .3);
+}
+
+.menu-toggle {
+    display: none;
+
+    background: none;
+    border: none;
+
+    color: white;
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    background:
+        linear-gradient(
+            90deg,
+            #080812 5%,
+            rgba(8,8,18,.88) 48%,
+            rgba(8,8,18,.28)
+        ),
+
+        linear-gradient(
+            0deg,
+            #080812,
+            transparent 50%
+        ),
+
+        url('https://images.unsplash.com/photo-1485846234645-a62644f84728?w=2000')
+        center/cover;
+}
+
+.hero-content {
+    max-width: 780px;
+    padding-top: 80px;
+}
+
+.eyebrow {
+    color: var(--light-violet);
+
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 800;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 94px);
+
+    font-weight: 900;
+    line-height: .98;
+
+    letter-spacing: -6px;
+}
+
+.hero h1 span {
+    background: linear-gradient(
+        90deg,
+        #6366F1,
+        #A78BFA
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    color: #B6B4C8;
+
+    line-height: 1.9;
+    font-size: 15px;
+
+    max-width: 520px;
+
+    margin: 28px 0 35px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.secondary-btn {
+    border: 1px solid var(--border);
+
+    padding: 13px 22px;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.secondary-btn:hover {
+    border-color: var(--violet);
+    color: var(--light-violet);
+}
+
+/* ==============================
+   GENERAL SECTIONS
+============================== */
+
+section {
+    padding: 110px 0;
+}
+
+.section-label {
+    color: var(--light-violet);
+
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 800;
+
+    margin-bottom: 17px;
+}
+
+.section-title {
+    font-size: clamp(32px, 5vw, 53px);
+
+    letter-spacing: -2px;
+    line-height: 1.1;
+
+    margin-bottom: 22px;
+}
+
+.section-desc {
+    color: var(--muted);
+
+    max-width: 600px;
+
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+/* ==============================
+   ABOUT SECTION
+============================== */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+
+    align-items: center;
+}
+
+.about-image {
+    min-height: 430px;
+
+    background:
+        linear-gradient(
+            0deg,
+            rgba(8,8,18,.35),
+            transparent
+        ),
+
+        url('https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=1000')
+        center/cover;
+
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.about-text p {
+    color: var(--muted);
+
+    line-height: 1.9;
+    font-size: 14px;
+
+    margin-bottom: 19px;
+}
+
+/* ==============================
+   SERVICES
+============================== */
+
+.services,
+.process {
+    background: #0D0D19;
+}
+
+.service-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+
+    margin-top: 48px;
+}
+
+.service-card {
+    padding: 32px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    transition: .35s;
+}
+
+.service-card:hover {
+    border-color: var(--violet);
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 12px 35px rgba(99,102,241,.1);
+}
+
+.service-number {
+    color: var(--light-violet);
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.service-card h3 {
+    font-size: 19px;
+    margin: 30px 0 14px;
+}
+
+.service-card p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* ==============================
+   PROJECTS
+============================== */
+
+.work-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+
+    margin-top: 45px;
+}
+
+.work-card {
+    height: 310px;
+
+    position: relative;
+    overflow: hidden;
+
+    border-radius: 8px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.work-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    opacity: .72;
+
+    transition: .5s;
+}
+
+.work-card:hover img {
+    transform: scale(1.08);
+    opacity: .45;
+}
+
+.work-card::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        0deg,
+        rgba(8,8,18,.9),
+        transparent 70%
+    );
+}
+
+.work-info {
+    position: absolute;
+
+    bottom: 25px;
+    left: 25px;
+
+    z-index: 2;
+}
+
+.work-info small {
+    color: var(--light-violet);
+
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.work-info h3 {
+    font-size: 23px;
+    margin-top: 9px;
+}
+
+/* ==============================
+   PROCESS
+============================== */
+
+.process-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+
+    margin-top: 45px;
+}
+
+.process-item {
+    border-top: 2px solid var(--violet);
+    padding-top: 25px;
+}
+
+.process-item h3 {
+    font-size: 19px;
+    margin: 16px 0;
+}
+
+.process-item p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* ==============================
+   CONTACT
+============================== */
+
+.contact-box {
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        120deg,
+        #17153A,
+        #251747
+    );
+
+    border: 1px solid rgba(139,92,246,.35);
+
+    padding: 70px 35px;
+
+    text-align: center;
+    border-radius: 10px;
+}
+
+.contact-box::before {
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    border-radius: 50%;
+
+    background: rgba(99,102,241,.15);
+
+    filter: blur(80px);
+
+    top: -150px;
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+.contact-box h2 {
+    position: relative;
+
+    font-size: clamp(34px,5vw,55px);
+
+    letter-spacing: -2px;
+    line-height: 1.15;
+
+    margin-bottom: 20px;
+}
+
+.contact-box p {
+    position: relative;
+
+    color: #BDB9D4;
+
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.contact-box a {
+    position: relative;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer p,
+footer a:not(.logo) {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer a:hover {
+    color: var(--light-violet);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media(max-width: 800px) {
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 76px;
+        left: 0;
+
+        width: 100%;
+
+        background: #11111F;
+
+        flex-direction: column;
+
+        padding: 28px 5%;
+        gap: 24px;
+
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hero h1 {
+        letter-spacing: -3px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-image {
+        min-height: 320px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+
+    section {
+        padding: 80px 0;
+    }
+
+    .hero h1 {
+        font-size: 51px;
+    }
+
+    .service-grid,
+    .work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .work-card {
+        height: 250px;
+    }
+
+    .contact-box {
+        padding: 50px 20px;
+    }
+
+    .hero-actions {
+        flex-wrap: wrap;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ==============================
+     NAVIGATION
+============================== -->
+
+<header>
+
+    <div class="container nav">
+
+        <a class="logo" href="#home">
+            INVENT<span>.</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Our Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <a href="#contact" class="nav-btn">
+            Let's Talk ↗
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- ==============================
+     HERO
+============================== -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-content">
+
+        <div class="eyebrow">
+            INVENT PRODUCTIONS · CREATIVE STUDIO
+        </div>
+
+        <h1>
+            WE CREATE.<br>
+            WE CAPTURE.<br>
+            <span>WE INSPIRE.</span>
+        </h1>
+
+        <p>
+            We transform ideas into compelling visual stories.
+            Bringing creativity, technology and imagination
+            together to create something extraordinary.
+        </p>
+
+        <div class="hero-actions">
+
+            <a href="#work" class="primary-btn">
+                Explore Our Work ↗
+            </a>
+
+            <a href="#about" class="secondary-btn">
+                Discover Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     ABOUT
+============================== -->
+
+<section id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image"></div>
+
+        <div class="about-text">
+
+            <div class="section-label">
+                WHO WE ARE
+            </div>
+
+            <h2 class="section-title">
+                Creativity has no limits.
+                Neither do we.
+            </h2>
+
+            <p>
+                Invent Productions is a creative production
+                house focused on transforming ideas into
+                meaningful visual experiences.
+            </p>
+
+            <p>
+                From concept development to final delivery,
+                we bring stories to life through creativity,
+                thoughtful execution and attention to detail.
+            </p>
+
+            <a href="#contact" class="primary-btn">
+                Work With Us ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     SERVICES
+============================== -->
+
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="section-label">
+            WHAT WE DO
+        </div>
+
+        <h2 class="section-title">
+            Our Creative Services.
+        </h2>
+
+        <p class="section-desc">
+            Ideas, visuals and experiences crafted
+            to make your brand stand out.
+        </p>
+
+
+        <div class="service-grid">
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    01 / VIDEO
+                </div>
+
+                <h3>Video Production</h3>
+
+                <p>
+                    Creative films, promotional videos,
+                    advertisements and brand storytelling.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    02 / PHOTO
+                </div>
+
+                <h3>Photography</h3>
+
+                <p>
+                    Professional photography, product shoots,
+                    events and creative visual content.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    03 / BRAND
+                </div>
+
+                <h3>Branding & Design</h3>
+
+                <p>
+                    Visual identities, creative designs and
+                    branding experiences for businesses.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    04 / DIGITAL
+                </div>
+
+                <h3>Digital Content</h3>
+
+                <p>
+                    Social media creatives, reels, campaigns
+                    and digital-first content.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    05 / EVENTS
+                </div>
+
+                <h3>Event Coverage</h3>
+
+                <p>
+                    Capturing memorable moments through
+                    professional event photography and films.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    06 / IDEAS
+                </div>
+
+                <h3>Creative Direction</h3>
+
+                <p>
+                    Concept development, visual planning
+                    and creative execution.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     PROJECTS
+============================== -->
+
+<section id="work">
+
+    <div class="container">
+
+        <div class="section-label">
+            SELECTED WORKS
+        </div>
+
+        <h2 class="section-title">
+            Ideas turned into visuals.
+        </h2>
+
+        <p class="section-desc">
+            A glimpse into the stories, concepts and
+            projects we bring to life.
+        </p>
+
+
+        <div class="work-grid">
+
+            <div class="work-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=1000"
+                    alt="Film production"
+                    loading="lazy"
+                >
+
+                <div class="work-info">
+
+                    <small>VIDEO PRODUCTION</small>
+                    <h3>Project One</h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="work-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000"
+                    alt="Creative photography"
+                    loading="lazy"
+                >
+
+                <div class="work-info">
+
+                    <small>PHOTOGRAPHY</small>
+                    <h3>Project Two</h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="work-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000"
+                    alt="Creative workspace"
+                    loading="lazy"
+                >
+
+                <div class="work-info">
+
+                    <small>BRANDING</small>
+                    <h3>Project Three</h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="work-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1000"
+                    alt="Event production"
+                    loading="lazy"
+                >
+
+                <div class="work-info">
+
+                    <small>EVENT COVERAGE</small>
+                    <h3>Project Four</h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     OUR PROCESS
+============================== -->
+
+<section class="process">
+
+    <div class="container">
+
+        <div class="section-label">
+            HOW WE WORK
+        </div>
+
+        <h2 class="section-title">
+            From imagination to creation.
+        </h2>
+
+
+        <div class="process-grid">
+
+            <div class="process-item">
+
+                <div class="service-number">
+                    01 / DISCOVER
+                </div>
+
+                <h3>Understand the Vision</h3>
+
+                <p>
+                    Every great project begins with an idea.
+                    We understand your goals and explore possibilities.
+                </p>
+
+            </div>
+
+
+            <div class="process-item">
+
+                <div class="service-number">
+                    02 / CREATE
+                </div>
+
+                <h3>Bring Ideas to Life</h3>
+
+                <p>
+                    We plan, design, produce and create
+                    meaningful visual experiences.
+                </p>
+
+            </div>
+
+
+            <div class="process-item">
+
+                <div class="service-number">
+                    03 / DELIVER
+                </div>
+
+                <h3>Make an Impact</h3>
+
+                <p>
+                    We deliver the final experience with
+                    quality, creativity and attention to detail.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     CONTACT
+============================== -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <div class="contact-box">
+
+            <div class="section-label">
+                HAVE A PROJECT IN MIND?
+            </div>
+
+            <h2>
+                Let's create something
+                <br>
+                extraordinary.
+            </h2>
+
+            <p>
+                Have an idea? Let's discuss how
+                we can bring it to life.
+            </p>
+
+            <a
+                href="mailto:hello@inventproductions.com"
+                class="primary-btn"
+            >
+                Start a Conversation ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     FOOTER
+============================== -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <a class="logo" href="#home">
+            INVENT<span>.</span>
+        </a>
+
+        <p>
+            © <span id="year"></span>
+            Invent Productions. All rights reserved.
+        </p>
+
+        <a href="#home">
+            Back to top ↑
+        </a>
+
+    </div>
+
+</footer>
+
+
+<!-- ==============================
+     JAVASCRIPT
+============================== -->
+
+<script>
+
+const menuToggle = document.getElementById('menuToggle');
+
+const navLinks = document.getElementById('navLinks');
+
+
+menuToggle.addEventListener('click', () => {
+
+    navLinks.classList.toggle('active');
+
+    const isOpen = navLinks.classList.contains('active');
+
+    menuToggle.textContent = isOpen ? '✕' : '☰';
+
+    menuToggle.setAttribute('aria-expanded', isOpen);
+
+});
+
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+
+    link.addEventListener('click', () => {
+
+        navLinks.classList.remove('active');
+
+        menuToggle.textContent = '☰';
+
+        menuToggle.setAttribute('aria-expanded', 'false');
+
+    });
+
+});
+
+
+document.getElementById('year').textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
